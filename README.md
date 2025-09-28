@@ -1,6 +1,7 @@
 # Dockerizing Simple Django Login and Registration
 
-[![CI pipeline](https://github.com/vaishnavi08072000/Dockerize-django-login-app/actions/workflows/ci.yml/badge.svg)](https://github.com/vaishnavi08072000/Dockerize-django-login-app/actions/workflows/ci.yml)
+[![CI pipeline](https://github.com/Naveenp07/Dockerize-django-login-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Naveenp07/Dockerize-django-login-app/edit/main/README.md)
+
 
 
 An example of Django project with basic user functionality.
@@ -79,7 +80,7 @@ If you need dynamic URLs with the language code, check out https://github.com/eg
 #### Clone the project
 
 ```bash
-git clone https://github.com/vaishnavi08072000/Dockerize-django-login-app.git
+git clone https://github.com/Naveenp07/Dockerize-django-login-app.git
 cd Dockerize-django-login-app
 ```
 
